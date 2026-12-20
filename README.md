@@ -166,8 +166,10 @@ Currently improving my coding skills through Java and Data Structures & Algorith
 <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=22C55E" />
 </a>
 
+<br><br>
+
 <a href="mailto:kavyasenthil505@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-15803D?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-kavyasenthil505%40gmail.com-15803D?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 </div>
