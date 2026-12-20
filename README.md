@@ -8,7 +8,9 @@
 <p>
 <a href="https://kavyaa-portfolio-iota.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-22C55E?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/kavya-varsini-s-54b057321/"><img src="https://img.shields.io/badge/LinkedIn-166534?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:kavyasenthil505@gmail.com"><img src="https://img.shields.io/badge/Email-15803D?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=kavyasenthil505@gmail.com" target="_blank">
+<img src="https://img.shields.io/badge/EMAIL-kavyasenthil505%40gmail.com-22C55E?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 </p>
 
 </div>
